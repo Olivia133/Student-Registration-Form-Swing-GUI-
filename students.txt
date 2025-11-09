@@ -1,0 +1,18 @@
+Name: Olivia Das
+Age: 19
+Gender: Female
+Course: B-Tech in CSE Software
+Email: oliviadas1004@gmail.com
+--------------------------------------
+Name: Ayantika Das
+Age: 20
+Gender: Female
+Course: BA in Philosophy
+Email: ayantikadas@gmail.com
+--------------------------------------
+Name: Ritisha Baghci
+Age: 19
+Gender: Female
+Course: BA in Sociology
+Email: ritishabagchi@gmail.com
+--------------------------------------
